@@ -14,7 +14,7 @@ www.touchgal.top#touchgal.top-JP
 8.210.40.146:443#8.210.40.146-HK
 150.109.117.145:443#150.109.117.145-HK
 
-www.broadcom.com:443:2053#www.broadcom.com:443-SG
+www.broadcom.com:443#www.broadcom.com:443-SG
 80.251.214.86:443#80.251.214.86-SG
 
 [2803:f800:52::]#2803:f800:53-SG
