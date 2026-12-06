@@ -13,6 +13,7 @@ www.touchgal.top#touchgal.top-JP
 
 47.76.47.182:443#47.76.47.182-HK
 150.109.117.145:443#150.109.117.145-HK
+111.254.158.55:12286#111.254.158.55-TW
 
 www.broadcom.com:443#www.broadcom.com-SG
 
