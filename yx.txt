@@ -11,7 +11,7 @@ box.badd.cc:2053#box.badd.cc-JP
 ct.877774.xyz:8443#ct.877774.xyz-JP
 www.touchgal.top#touchgal.top-JP
 
-8.210.40.146:443#8.210.40.146-HK
+47.76.47.182:443#47.76.47.182-HK
 150.109.117.145:443#150.109.117.145-HK
 
 www.broadcom.com:443#www.broadcom.com-SG
